@@ -59,7 +59,7 @@ make depend && make && sudo make install
 ### Packet Pacing and Kernel patches
 
 ipgen can be used with stock kernels of FreeBSD and Linux.
-However, it packet generation is bursty, i.e., it tries to send
+However, packet generation is bursty, i.e., it tries to send
 packets at once as much as possible.
 The behavior may be undesired for DUT.
 
